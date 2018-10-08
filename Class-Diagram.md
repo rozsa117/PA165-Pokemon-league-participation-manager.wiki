@@ -1,1 +1,1 @@
-![The class diagram](C:\Users\User\Desktop\Java seminar project diagrams)
+Class diagram for this project.
