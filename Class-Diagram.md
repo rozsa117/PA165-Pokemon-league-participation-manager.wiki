@@ -1,1 +1,1 @@
-![](C:\Users\User\Desktop\Java seminar project diagrams)
+![The class diagram](C:\Users\User\Desktop\Java seminar project diagrams)
