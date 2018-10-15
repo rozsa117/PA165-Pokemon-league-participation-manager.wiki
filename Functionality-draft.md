@@ -1,5 +1,5 @@
 Trainer can:
-* log in with username and password (higher functionality - gym leader, admin - is determined from trainer's permissions)
+* log in with username and passwor
 * change their name and surname (update trainer)
 * "catch" (create new) Pokemon
   * includes viewing a list of Pokemon Species for selecting species of the "caught" pokemon
@@ -20,6 +20,7 @@ Trainer can:
 Gym Leader can:
 * do all things a trainer can, except create a challenge against their own gym
   * if an outstanding challenge exists for a gym and the trainer then becomes the gym leader, the challenge should automatically be deleted
+* **gym leader is distinguished from ordinary trainer only by their trainer profile/entity appearing as gym leader in one of the gyms**
 * view challenges against their gym (+filter according to status)
 * close an outstanding challenge (set its state from <enum constant name TBD> to <TBD - success> or <TBD - fail>)
 * (on discovery of serious breach of the pokemon league rules) change state of challenge between <TBD - success> and <TBD - fail>
@@ -27,6 +28,7 @@ Gym Leader can:
 
 Admin can:
 * do all things a trainer can
+* **admin is distinguished from ordinary trainer by a set flag (boolean) in their trainer profile/entity**
 * Create and delete gyms
 * Appoint gym leaders (update the gym)
   * on appointment, the gyms specialization should reset to null
