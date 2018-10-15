@@ -20,6 +20,7 @@ Trainer can:
 Gym Leader can:
 * do all things a trainer can, except create a challenge against their own gym
   * if an outstanding challenge exists for a gym and the trainer then becomes the gym leader, the challenge should automatically be deleted
+  * if a closed (won/lost) challenge exists for a gym and the trainer then becomes the gym leader, the challenge should be preserved, however, the gym leader should be prevented from modifying this challenge
 * **gym leader is distinguished from ordinary trainer only by their trainer profile/entity appearing as gym leader in one of the gyms**
 * view challenges against their gym (+filter according to status)
 * close an outstanding challenge (set its state from <TBD - waiting> to <TBD - success> or <TBD - fail>)
