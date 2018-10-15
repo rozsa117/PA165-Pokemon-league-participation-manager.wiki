@@ -2,24 +2,24 @@ Trainer can:
 * log in with username and password (higher functionality - gym leader, admin - is determined from trainer's permissions)
 * change their name and surname (update trainer)
 * "catch" (create new) Pokemon
-* * includes viewing a list of Pokemon Species for selecting species of the "caught" pokemon
+  * includes viewing a list of Pokemon Species for selecting species of the "caught" pokemon
 * rename (update nickname) Pokemon
 * train Pokemon
-* * increase level (by at least 1)
-* * evolve - update species to next step in evolution tree
+  * increase level (by at least 1)
+  * evolve - update species to next step in evolution tree
 * release (delete) Pokemon
 * view Pokemon (their or other trainers teams)
-* * includes listing all trainers for the case of viewing teams of other trainers
+  * includes listing all trainers for the case of viewing teams of other trainers
 * create a new gym challenge (againts a gym which they haven't challenged yet)
 * withdraw a gym challenge if it is pending (no result has been determined yet)
 * _(optional feature) gift Pokemon to other trainer (update trainer id)_
-* * includes listing all trainers
+  * includes listing all trainers
 * _(optional-optional feature) change their password_
 * **each trainer can change only their own Pokemon - gifting a Pokemon removes it from their management**
 
 Gym Leader can:
 * do all things a trainer can, except create a challenge against their own gym
-* * if an outstanding challenge exists for a gym and the trainer then becomes the gym leader, the challenge should automatically be deleted
+  * if an outstanding challenge exists for a gym and the trainer then becomes the gym leader, the challenge should automatically be deleted
 * view challenges against their gym (+filter according to status)
 * close an outstanding challenge (set its state from <enum constant name TBD> to <TBD - success> or <TBD - fail>)
 * (on discovery of serious breach of the pokemon league rules) change state of challenge between <TBD - success> and <TBD - fail>
@@ -29,10 +29,10 @@ Admin can:
 * do all things a trainer can
 * Create and delete gyms
 * Appoint gym leaders (update the gym)
-* * on appointment, the gyms specialization should reset to null
-* * one trainer can lead only one gym
+  * on appointment, the gyms specialization should reset to null
+  * one trainer can lead only one gym
 * create, update (excl. evolutionary data) and delete pokemon species
-* * the usual species rules apply (unique species name, must have primary type, can have a secondary type that must be different from primary)
+  * the usual species rules apply (unique species name, must have primary type, can have a secondary type that must be different from primary)
 * _(optional feature) update pokemon species evolution data (must prevent cyclic evolution chains)_
 * _(optional-optional feature) give/revoke admin rights from others_
 * _(optional-optional feature) create new users and delete existing users (and all their data)_
