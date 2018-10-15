@@ -1,5 +1,5 @@
 Trainer can:
-* log in with username and passwor
+* log in with username and password
 * change their name and surname (update trainer)
 * "catch" (create new) Pokemon
   * includes viewing a list of Pokemon Species for selecting species of the "caught" pokemon
@@ -10,7 +10,7 @@ Trainer can:
 * release (delete) Pokemon
 * view Pokemon (their or other trainers teams)
   * includes listing all trainers for the case of viewing teams of other trainers
-* create a new gym challenge (againts a gym which they haven't challenged yet)
+* create a new gym challenge (against a gym which they haven't challenged yet)
 * withdraw a gym challenge if it is pending (no result has been determined yet)
 * _(optional feature) gift Pokemon to other trainer (update trainer id)_
   * includes listing all trainers
