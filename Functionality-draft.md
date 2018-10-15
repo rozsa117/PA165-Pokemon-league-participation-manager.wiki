@@ -22,7 +22,7 @@ Gym Leader can:
   * if an outstanding challenge exists for a gym and the trainer then becomes the gym leader, the challenge should automatically be deleted
 * **gym leader is distinguished from ordinary trainer only by their trainer profile/entity appearing as gym leader in one of the gyms**
 * view challenges against their gym (+filter according to status)
-* close an outstanding challenge (set its state from <enum constant name TBD> to <TBD - success> or <TBD - fail>)
+* close an outstanding challenge (set its state from <TBD - waiting> to <TBD - success> or <TBD - fail>)
 * (on discovery of serious breach of the pokemon league rules) change state of challenge between <TBD - success> and <TBD - fail>
 * set the specialization of a gym in a pokemon type according to their preference (including null for no specialization/mixed)
 
