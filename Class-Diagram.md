@@ -1,3 +1,3 @@
 Class diagram for this project.
 
-![](/Class Diagram.jpg)
+[[Class Diagram.jpg|ALT TEXT]]
