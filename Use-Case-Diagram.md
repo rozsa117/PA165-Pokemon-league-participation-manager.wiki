@@ -1,3 +1,3 @@
-Use case diagram of the project.
+Use case diagram for this project.
 
 [[Use Case Diagram.jpg|]]
