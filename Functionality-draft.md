@@ -41,7 +41,8 @@ Admin can:
 * _(optional-optional feature) create new users and delete existing users (and all their data)_
 
 Challenge status:  
-  The following challenge status changes are allowed only:  
+
+The following challenge status changes are allowed only:
 * from **WON** to **REVOKED**  
 * from **LOST** to **WAITING_TO_ACCEPT**  
 * from **REVOKED** to **WON**  
