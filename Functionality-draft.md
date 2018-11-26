@@ -39,3 +39,10 @@ Admin can:
 * _(optional feature) update pokemon species evolution data (must prevent cyclic evolution chains)_
 * _(optional-optional feature) give/revoke admin rights from others_
 * _(optional-optional feature) create new users and delete existing users (and all their data)_
+
+Challenge status:
+The following challenge status changes are allowed only:
+From **WON** to **REVOKED**
+From **LOST** to **WAITING_TO_ACCEPT**
+From **REVOKED** to **WON**
+From **WAITING_TO_ACCEPT** to **WON** or **LOST**
