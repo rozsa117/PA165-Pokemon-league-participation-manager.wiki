@@ -42,7 +42,7 @@ Admin can:
 
 Challenge status:  
 
-The following challenge status changes are allowed only:
+_Only the following challenge status changes are allowed._
 * from **WON** to **REVOKED**  
 * from **LOST** to **WAITING_TO_ACCEPT**  
 * from **REVOKED** to **WON**  
