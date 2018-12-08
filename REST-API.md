@@ -134,7 +134,7 @@ Removes selected pokemon species by Id.
 **Example call**:
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-curl -i -X -DELETE http://localhost:8080/pa165/rest/pokemonSpecies/4
+curl -i -X DELETE http://localhost:8080/pa165/rest/pokemonSpecies/4
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
  
