@@ -4,16 +4,15 @@ Pokemon League Participation Manager REST API
 Introduction
 ------------
 
-The Pokemon League Participation API is a HTTP-based RESTfull API. At the moment
-it is provided as a demo API for the entity PokemonSpecies only. There is no
-authorization implemented.
+The Pokemon League Participation Manager API is a HTTP-based RESTfull API. At the moment it is provided as a demo API for the entity pokemon species only. There is
+no authorization implemented.
 
  
 
-Usage 
+Usage
 ------
 
-The API runs at context `/pa165/rest/`. The PokemonSpecies entity uses a prefix
+The API runs at context `/pa165/rest/`. The pokemon species entity uses a prefix
 `pokemonSpecies`.
 
 You can install the application using following commands (you must have *Git*
@@ -21,7 +20,7 @@ and *Maven* installed on your machine):
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 git clone https://github.com/rozsa117/PA165-Pokemon-league-participation-manager.git
-cd PA165-Pokemon-league-participation-manager 
+cd PA165-Pokemon-league-participation-manager
 mvn clean install
 cd pokemon-rest
 mvn cargo:run
@@ -35,13 +34,13 @@ You can test the API using *Curl* by following command:
 curl -i -X GET http://localhost:8080/pa165/rest/
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-You will get the list of available URIs (at the moment only *PokemonSpecies*):
+You will get the list of available URIs (at the moment only *pokemon species*):
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 {"pokemon_species_uri":"/pokemonSpecies"}
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Using following command you can get the root action **getPokemonSpecies**:
+Using following command you can get the root action *getPokemonSpecies*:
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 curl -i -X GET http://localhost:8080/pa165/rest/pokemonSpecies
@@ -58,9 +57,9 @@ quotes (`"`) and double quotes (`"`) with escaped double quotes (`\"`).
 Actions
 -------
 
-### getPokemonSpecies
+### Get all pokemon species
 
-Returns all Pokemon Species
+Returns all pokemon species.
 
 **HTTP-method**: GET
 
@@ -74,9 +73,9 @@ Returns all Pokemon Species
 curl -i -X GET http://localhost:8080/pa165/rest/pokemonSpecies
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-### findPokemonSpeciesById
+### Find a pokemon species by id
 
-returns Pokemon Species with the given id.
+Returns pokemon species with the given id.
 
 **HTTP-method**: GET
 
@@ -84,7 +83,7 @@ returns Pokemon Species with the given id.
 
 **Parameters**:
 
--   *id* Id of the Pokemon Species.
+-   *id* Identification of the pokemon species.
 
 **Example call**:
 
@@ -94,9 +93,9 @@ curl -i -X GET http://localhost:8080/pa165/rest/pokemonSpecies/1
 
  
 
-### createPokemonSpecies
+### Create new pokemon species
 
-Creates a new PokemonSpecies
+Creates a new pokemon species.
 
 **HTTP-method**: POST
 
@@ -104,13 +103,13 @@ Creates a new PokemonSpecies
 
 **Parameters**:
 
--   *speciesName* Pokemon Species name
+-   *speciesName* Name of pokemon species
 
--   *primaryType* Pokemon Species primary type
+-   *primaryType* Primary type of pokemon species
 
--   *secondaryType* Pokemon Species secondary type
+-   *secondaryType* Secondary type of pokemon species (nullable)
 
--   *evolvesFrom* Evolution predecessor
+-   *preevolutionId* Identification of pokemon species it is evolved from (nullable)
 
 **Example call**:
 
@@ -120,9 +119,9 @@ curl -X POST -i -H "Content-Type: application/json" --data '{"speciesName":"Char
 
  
 
-### removePokemonSpecies
+### Remove a pokemon species
 
-removes selected Pokemon Species by Id
+Removes selected pokemon species by Id.
 
 **HTTP-method**: DELETE
 
@@ -130,7 +129,7 @@ removes selected Pokemon Species by Id
 
 **Parameters**:
 
--   *id* Id of the Pokemon Species to be deleted
+-   *id* Identification of the pokemon species to be deleted
 
 **Example call**:
 
@@ -140,9 +139,9 @@ curl -i -X -DELETE http://localhost:8080/pa165/rest/pokemonSpecies/4
 
  
 
-### getAllEvolutionsOfPokemonSpecies
+### Get all evolutions of pokemon species
 
-returns all evolutions of selected Pokemon Species by Id
+Returns all evolutions of selected pokemon species.
 
 **HTTP-method**: GET
 
@@ -150,7 +149,7 @@ returns all evolutions of selected Pokemon Species by Id
 
 **Parameters**:
 
--   *id* Id of the Pokemon Species to be deleted
+-   *id* Identification of the pokemon species to find all evolutions.
 
 **Example call**:
 
@@ -160,9 +159,9 @@ curl -i -X GET http://localhost:8080/pa165/rest/pokemonSpecies/1/allEvolutions
 
  
 
-### changePreevolution
+### Change preevolution of a pokemon species
 
-changes evolvesFrom of selected Pokemon Species
+Changes preevolution of selected pokemon species.
 
 **HTTP-method**: POST
 
@@ -170,9 +169,9 @@ changes evolvesFrom of selected Pokemon Species
 
 **Parameters**:
 
--   *speciesId* changed Pokemon Species Id
+-   *speciesId* Identification of pokemon species to change the preevolution.
 
--   *preevolutionId* Id of the new Preevolution Pokemon Species
+-   *preevolutionId* Identification the new preevolution of the pokemon species.
 
 **Example call**:
 
@@ -182,9 +181,9 @@ curl -X POST -i -H "Content-Type: application/json" --data '{"speciesId":"4","pr
 
  
 
-### changeTyping
+### Change the type of a pokemon species.
 
-changes primary and secondary typesof selected Pokemon Species
+Changes primary or secondary type (or both) of selected pokemon species.
 
 **HTTP-method**: POST
 
@@ -192,11 +191,11 @@ changes primary and secondary typesof selected Pokemon Species
 
 **Parameters**:
 
--   *speciesId* changed Pokemon Species Id
+-   *speciesId* Identification of pokemon species to change the types.
 
--   *primaryType* new primary type
+-   *primaryType* New primary type of pokemon species.
 
--   *secondaryType* new secondary type
+-   *secondaryType* New secondary type of pokemon species.
 
 **Example call**:
 
