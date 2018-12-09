@@ -50,7 +50,8 @@ curl -i -X GET http://localhost:8080/pa165/rest/pokemonSpecies
 
 Please note that lower stated examples do not work in Windows shell. To use the
 commands in Windows you have to substitute single quotes (`'`) with double
-quotes (`"`) and double quotes (`"`) with escaped double quotes (`\"`).
+quotes (`"`) and double quotes (`"`) with escaped double quotes (`\"`) for all JSON
+objects used.
 
  
 
