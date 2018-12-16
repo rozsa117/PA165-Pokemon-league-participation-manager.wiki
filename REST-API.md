@@ -112,12 +112,12 @@ Creates a new pokemon species.
 
 -   *secondaryType* Secondary type of pokemon species (nullable)
 
--   *preevolutionId* Identification of pokemon species it is evolved from (nullable)
+-   *evolvesFromId* Identification of pokemon species it is evolved from (nullable)
 
 **Example call**:
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-curl -X POST -i -H "Content-Type: application/json" --data '{"speciesName":"Charmander","primaryType":"FIRE","secondaryType":"DRAGON","preevolutionId":null}' http://localhost:8080/pa165/rest/pokemonSpecies/create
+curl -X POST -i -H "Content-Type: application/json" --data '{"speciesName":"Charmander","primaryType":"FIRE","secondaryType":"DRAGON","evolvesFromId":null}' http://localhost:8080/pa165/rest/pokemonSpecies/create
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
  
@@ -172,14 +172,14 @@ Changes preevolution of selected pokemon species.
 
 **Parameters**:
 
--   *speciesId* Identification of pokemon species to change the preevolution.
+-   *id* Identification of pokemon species to change the preevolution.
 
--   *preevolutionId* Identification the new preevolution of the pokemon species.
+-   *evolvesFrom* Identification the new preevolution of the pokemon species.
 
 **Example call**:
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-curl -X POST -i -H "Content-Type: application/json" --data '{"speciesId":"4","preevolutionId":"3"}' http://localhost:8080/pa165/rest/pokemonSpecies/changePreevolution
+curl -X POST -i -H "Content-Type: application/json" --data '{"id":"4","evolvesFrom":"3"}' http://localhost:8080/pa165/rest/pokemonSpecies/changePreevolution
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
  
@@ -194,7 +194,7 @@ Changes primary or secondary type (or both) of selected pokemon species.
 
 **Parameters**:
 
--   *speciesId* Identification of pokemon species to change the types.
+-   *id* Identification of pokemon species to change the types.
 
 -   *primaryType* New primary type of pokemon species.
 
@@ -203,5 +203,5 @@ Changes primary or secondary type (or both) of selected pokemon species.
 **Example call**:
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-curl -X POST -i -H "Content-Type: application/json" --data '{"speciesId":"4","primaryType":"FIRE","secondaryType":"DRAGON"}' http://localhost:8080/pa165/rest/pokemonSpecies/changeTyping
+curl -X POST -i -H "Content-Type: application/json" --data '{"id":"4","primaryType":"FIRE","secondaryType":"DRAGON"}' http://localhost:8080/pa165/rest/pokemonSpecies/changeTyping
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
