@@ -10,6 +10,7 @@ Trainer can:
 * view Pokemon (their or other trainers teams)
   * includes listing all trainers for the case of viewing teams of other trainers
 * create a new gym challenge (against a gym which they haven't challenged yet)
+* reopen a lost challenge (rechallenge a gym)
 * gift Pokemon to other trainer (update trainer id)
   * includes listing all trainers
 * change their password
@@ -21,8 +22,8 @@ Gym Leader can:
   * if a closed (won/lost) challenge exists for a gym and the trainer then becomes the gym leader, the challenge should be preserved, however, the gym leader should be prevented from modifying this challenge
 * **gym leader is distinguished from ordinary trainer only by their trainer profile/entity appearing as gym leader in one of the gyms**
 * view challenges against their gym
-* close an outstanding challenge (set its state from <TBD - waiting> to <TBD - success> or <TBD - fail>)
-* (on discovery of serious breach of the pokemon league rules) change state of challenge between <TBD - success> and <TBD - fail>
+* close an outstanding challenge (set its state from ```WAITING_TO_ACCEPT``` to ```WON``` or ```LOST```)
+* (on discovery of serious breach of the pokemon league rules) change state of challenge between ```WON``` and ```REVOKED```
 * set the specialization of a gym in a pokemon type according to their preference (including null for no specialization/mixed)
 
 Admin can:
