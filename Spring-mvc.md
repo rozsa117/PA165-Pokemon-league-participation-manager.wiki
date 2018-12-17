@@ -13,8 +13,11 @@ The application requires visitors to log in, except some pages like pokemon
 species. The following accounts are already created.
 
 username: "ash", password "ash123"
+
 username: "brock", password "brock123"
+
 username: "misty", password "misty123"
+
 
 They differ in privileges, Ash is admin and gym leader, Brock is gym leader
 and Misty is a just trainer.
