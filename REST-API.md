@@ -5,7 +5,7 @@ Introduction
 ------------
 
 The Pokemon League Participation Manager API is a HTTP-based RESTfull API. At the moment it is provided as a demo API for the entity pokemon species only. There is
-no authorization implemented.
+no authorization needed to use the api. It is localized in 3 languages, English (as default), Slovak and Hungarian.
 
  
 
@@ -137,7 +137,7 @@ Removes selected pokemon species by Id.
 **Example call**:
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-curl -i -X DELETE http://localhost:8080/pa165/rest/pokemonSpecies/4
+curl -i -X DELETE http://localhost:8080/pa165/rest/pokemonSpecies/5
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
  
