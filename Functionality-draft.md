@@ -10,7 +10,6 @@ Trainer can:
 * view Pokemon (their or other trainers teams)
   * includes listing all trainers for the case of viewing teams of other trainers
 * create a new gym challenge (against a gym which they haven't challenged yet)
-* withdraw a gym challenge if it is pending (no result has been determined yet)
 * gift Pokemon to other trainer (update trainer id)
   * includes listing all trainers
 * change their password
