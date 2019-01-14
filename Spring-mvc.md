@@ -12,6 +12,8 @@ application is localized to 3 languages English (as default), Slovak and Hungari
 The application requires visitors to log in, except some pages like pokemon
 species. The following accounts are already created.
 
+username: "mrGoodshow", password "admin1123"
+
 username: "ash", password "ash123"
 
 username: "brock", password "brock123"
