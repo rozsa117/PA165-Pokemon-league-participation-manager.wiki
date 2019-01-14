@@ -117,7 +117,7 @@ Creates a new pokemon species.
 **Example call**:
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-curl -X POST -i -H "Content-Type: application/json" --data '{"speciesName":"Charmander","primaryType":"FIRE","secondaryType":"DRAGON","evolvesFromId":null}' http://localhost:8080/pa165/rest/pokemonSpecies/create
+curl -X POST -i -H "Content-Type: application/json" --data '{"speciesName":"Gastly","primaryType":"GHOST","secondaryType":"POISON","evolvesFromId":null}' http://localhost:8080/pa165/rest/pokemonSpecies/create
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
  
@@ -137,7 +137,7 @@ Removes selected pokemon species by Id.
 **Example call**:
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-curl -i -X DELETE http://localhost:8080/pa165/rest/pokemonSpecies/5
+curl -i -X DELETE http://localhost:8080/pa165/rest/pokemonSpecies/16
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
  
@@ -179,7 +179,7 @@ Changes preevolution of selected pokemon species.
 **Example call**:
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-curl -X POST -i -H "Content-Type: application/json" --data '{"id":"4","evolvesFrom":"3"}' http://localhost:8080/pa165/rest/pokemonSpecies/changePreevolution
+curl -X POST -i -H "Content-Type: application/json" --data '{"id":"16","evolvesFrom":"10"}' http://localhost:8080/pa165/rest/pokemonSpecies/changePreevolution
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
  
@@ -203,5 +203,5 @@ Changes primary or secondary type (or both) of selected pokemon species.
 **Example call**:
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-curl -X POST -i -H "Content-Type: application/json" --data '{"id":"4","primaryType":"FIRE","secondaryType":"DRAGON"}' http://localhost:8080/pa165/rest/pokemonSpecies/changeTyping
+curl -X POST -i -H "Content-Type: application/json" --data '{"id":"16","primaryType":"FIRE","secondaryType":"DRAGON"}' http://localhost:8080/pa165/rest/pokemonSpecies/changeTyping
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
